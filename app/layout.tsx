@@ -22,7 +22,8 @@ const vt = VT323({
 export const metadata: Metadata = {
   title: "Farming Labs - @farming-labs/*",
   metadataBase: new URL("https://farming-labs.dev/"),
-  description: "Fixing JS problems",
+  description:
+    "An open source lab building frameworks and tools for apps that people and AI agents both use.",
 };
 
 export default function RootLayout({
